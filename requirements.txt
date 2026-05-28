@@ -1,0 +1,27 @@
+# ──────────────────────────────────────────────
+# Thai TTS Discord Bot – Python Dependencies
+# ──────────────────────────────────────────────
+
+# Discord bot framework (voice support included)
+discord.py[voice]>=2.4,<3
+
+# OmniVoice TTS (k2-fsa/OmniVoice)
+# Install PyTorch CUDA FIRST from https://pytorch.org/get-started/locally/
+# then install the rest of these deps.
+omnivoice>=0.1.5,<0.2
+
+# Audio I/O
+numpy>=1.26,<3
+soundfile>=0.12,<1
+
+# Environment variable loading
+python-dotenv>=1.0,<2
+
+# ──────────────────────────────────────────────
+# PyTorch CUDA (install separately – pick the right CUDA version):
+#
+#   pip install torch torchvision torchaudio \
+#       --index-url https://download.pytorch.org/whl/cu121
+#
+# Replace cu121 with your installed CUDA version (cu118, cu124, etc.)
+# ──────────────────────────────────────────────
